@@ -14,7 +14,7 @@ database.
 npm install tr-key-vault-client
 ```
 
-Node.js ≥ 18.
+Node.js ≥ 20.
 
 ## Library
 

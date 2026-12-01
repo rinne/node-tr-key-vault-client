@@ -1,6 +1,6 @@
 {
     "name": "tr-key-vault-client",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "description": "Client library and command line client for the tr-key-vault key vault server. Server-side JWT/JWE operations with vault-held keys over a minimal JSON-over-POST API.",
     "keywords": [
         "key-vault",
@@ -24,13 +24,13 @@
         "LICENSE"
     ],
     "engines": {
-        "node": ">=18"
+        "node": ">=20"
     },
     "scripts": {
         "test": "node --test test/*.test.js"
     },
     "dependencies": {
-        "optist": "^2.0.1"
+        "optist": "^3.0.2"
     },
     "repository": {
         "type": "git",
